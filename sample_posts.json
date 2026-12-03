@@ -1,0 +1,14 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "My First Post",
+    "body": "Learning programming and APIs."
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "Learning Linux",
+    "body": "Practicing Linux commands."
+  }
+]
