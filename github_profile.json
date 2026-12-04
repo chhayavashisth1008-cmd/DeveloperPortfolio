@@ -1,6 +1,14 @@
 {
-  "login": "octocat",
-  "id": 583231,
+  "login": "chhayavashisth1008-cmd",
+  "id": 320866267,
   "type": "User",
-  "name": "The Octocat"
+  "name": "Chhaya Sharma",
+  "company": "K. R. Mangalam University",
+  "location": "Gurugram, Haryana, India",
+  "bio": "B.Tech CSE Student, K. R. Mangalam University, Python, Linux, Git",
+  "public_repos": 7,
+  "followers": 0,
+  "following": 0,
+  "avatar_url": "https://avatars.githubusercontent.com/u/320866267?v=4",
+  "html_url": "https://github.com/chhayavashisth1008-cmd"
 }
