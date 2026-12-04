@@ -23,3 +23,8 @@ This project demonstrates working with GitHub API and JSON data.
 Visit my Developer Portfolio:
 
 https://chhayavashisth1008-cmd.github.io/DeveloperPortfolio/
+## Project Screenshots
+
+![Screenshot 1](2.png)
+![Screenshot 2](3.png)
+![Screenshot 3](4.png)
