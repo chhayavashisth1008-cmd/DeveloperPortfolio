@@ -14,3 +14,12 @@ This project demonstrates working with GitHub API and JSON data.
 - GitHub API
 - JSON
 - Python
+# Developer Portfolio
+
+## GitHub API Project
+
+## Live Website
+
+Visit my Developer Portfolio:
+
+https://chhayavashisth1008-cmd.github.io/DeveloperPortfolio/
